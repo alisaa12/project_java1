@@ -1,0 +1,53 @@
+# Maven
+target/
+.classpath
+.project
+.settings/
+*.class
+dependency-reduced-pom.xml
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.iml
+*.iws
+*.ipr
+out/
+.DS_Store
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# OS
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Node (if used)
+node_modules/
+npm-debug.log
+
+# Compiled
+*.pyc
+__pycache__/
+
+# Build
+build/
+dist/
+.gradle/
+
+# Local development
+local-config.properties
